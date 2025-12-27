@@ -57,11 +57,6 @@ Language_Translation_Tool/
 
 │── README.md           
 
-│── L1.PNG              
-
-│── L2.PNG              
-
-│── L3.PNG            
 
 ## 🎯 Purpose of the Project
 
